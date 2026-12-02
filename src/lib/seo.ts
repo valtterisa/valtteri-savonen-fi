@@ -35,7 +35,7 @@ export function homeSeo(): SeoData {
     title: HOME_DOCUMENT_TITLE,
     description: DEFAULT_DESCRIPTION,
     keywords:
-      "Valtteri Savonen, product engineer, Trustmary, software engineer, web development, Next.js, TypeScript, Finland, quickshops.app, drophost.space, floras.app, haalarikone.fi",
+      "Valtteri Savonen, product engineer, Trustmary, Finland, quickshops.app, drophost.space, floras.app, haalarikone.fi",
     image: ogImageUrl("/og/home.png"),
     url: SITE_URL,
     type: "website",
@@ -54,7 +54,7 @@ export function tabSeo(tab: Tab): SeoData {
     return {
       ...homeSeo(),
       description:
-        "Work experience and background of Valtteri Savonen, product engineer at Trustmary from Finland.",
+        "Where Valtteri Savonen has worked: Trustmary, his own products, and client projects from Finland.",
       url: absoluteUrl("/?tab=experience"),
       canonical: absoluteUrl("/?tab=experience"),
     };
@@ -64,7 +64,7 @@ export function tabSeo(tab: Tab): SeoData {
     return {
       ...homeSeo(),
       description:
-        "Open-source and side projects by Valtteri Savonen including haalarikone.fi (~10k monthly users), landrr.js, and contributions to MarbleCMS.",
+        "Side projects by Valtteri Savonen: haalarikone.fi (student overall search), landrr.js, and open-source work on MarbleCMS.",
       url: absoluteUrl("/?tab=projects"),
       canonical: absoluteUrl("/?tab=projects"),
     };
@@ -79,9 +79,9 @@ export function blogTabSeo(): SeoData {
   return {
     ...homeSeo(),
     description:
-      "Blog posts by Valtteri Savonen about software engineering, products, and building on the web.",
+      "Writing by Valtteri Savonen on products, engineering, and what he is learning.",
     keywords:
-      "Valtteri Savonen blog, software engineering blog, web development, TypeScript, Next.js",
+      "Valtteri Savonen blog, software, products, building on the web",
     image: ogImageUrl("/og/blog.png"),
     url: blogUrl,
     canonical: blogUrl,

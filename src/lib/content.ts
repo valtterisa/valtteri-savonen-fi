@@ -45,12 +45,12 @@ export const products: Project[] = [
         id: "quickshops-product",
         title: "quickshops.app",
         summary:
-          "run an online store through chat — products, orders, and fulfillment for digital and physical goods.",
+          "run an online store through chat: products, orders, and delivery for digital and physical goods.",
         icon: "code",
-        description: `- Designed the UI and system architecture.
-- Full commerce surface: products/SKUs, inventory, Stripe Checkout (connected accounts), orders, digital delivery (signed blob URLs), and physical fulfillment state.
-- Agentic ops layer: natural-language chat drives catalog, pages, pricing, and order actions through a shared mutation bus (dashboard chat, Telegram, MCP tools enqueue the same patches; a commit step applies them to Convex).
-- Headless API for custom storefronts, plus HTTP API and MCP so external agents/tools can manage the same backend.`,
+        description: `- Designed the storefront and how the pieces fit together.
+- Sellers manage products, inventory, orders, and payouts, including digital downloads and physical shipping.
+- Much of the shop runs through chat: update the catalog, change pages, adjust pricing, handle orders (from the dashboard, Telegram, or other connected tools).
+- Custom storefronts and outside tools can talk to the same backend.`,
         skills: [
           "Next.js",
           "TypeScript",
@@ -76,10 +76,10 @@ export const products: Project[] = [
         id: "drophost-product",
         title: "drophost.space",
         summary:
-          "drop a file or a site, get a stable link. hosting without the setup.",
+          "upload a file or a site, get a link that stays put. hosting without the usual setup.",
         icon: "code",
-        description: `- Upload files or an \`index.html\` zip to Cloudflare R2 and serve them from a custom page (\`{slug}.drophost.space\`), including custom domains.
-- MCP so AI agents can use the app alongside a real user. Same publish path as the dashboard.`,
+        description: `- Upload a file or a zipped site and get a page on drophost.space (or your own domain).
+- Automated tools can publish the same way you do from the dashboard.`,
         skills: [
           "Next.js",
           "Cloudflare R2",
@@ -106,11 +106,11 @@ export const products: Project[] = [
         id: "floras-product",
         title: "floras.app",
         summary:
-          "chat with an ai that designs, builds, and deploys a real website.",
+          "describe the site you want in chat; it designs, builds, and publishes it.",
         icon: "code",
-        description: `- Chat with an AI agent that designs and builds the site as a real project (Astro), not a one-shot prompt dump.
-- Production sandbox: each session gets an isolated environment running the live site so you can preview and iterate before go-live.
-- Deploy to Cloudflare Pages + DNS for \`{slug}.floras.app\`.`,
+        description: `- You talk through what you want; it turns the conversation into a real site you can edit, not a one-shot blob of HTML.
+- Each session gets its own preview environment so you can see the live site before you ship.
+- Publish to an address on floras.app and point DNS there when you are ready.`,
         skills: [
           "Next.js",
           "TypeScript",
@@ -148,12 +148,11 @@ export const projects: Project[] = [
         id: "haalarikone-product",
         title: "haalarikone.fi",
         summary:
-          "10k monthly users. find what someone studies from their student overall colors.",
+          "about 10k monthly users. guess what someone studies from the colors on their finnish student overall.",
         icon: "code",
-        description: `- ~10k monthly users searching Finnish student overalls.
-- Normalized catalog in \`overall_data.json\`. next-intl owns fi/en/sv, including translated route segments and slugs.
-- Search pipeline: parse color/area/school/field tokens → subset JSON → Fuse.js rank. Claude Haiku is a fallback that only runs on an empty subset.
-- Finnish color morphology collapsed to a canonical key (\`valkoinen\` / \`valkoiset\`) before matching.`,
+        description: `- About 10k people a month use it to match overall colors to a field of study.
+- Catalog of overall patterns, with the site in Finnish, English, and Swedish.
+- Search understands color words and school names; if nothing matches, a small language model tries once as a fallback.`,
         skills: [
           "Next.js",
           "TypeScript",
@@ -185,11 +184,11 @@ export const projects: Project[] = [
         id: "landrr-product",
         title: "landrr.js",
         summary:
-          "a framework for building fast, seo-ready websites without the usual boilerplate.",
+          "a starter kit for fast websites that show up well in search, without the usual boilerplate.",
         icon: "code",
-        description: `- React 18 + Vite monorepo (\`@landrr/core\`, \`create-landrr-app\`) with SSR for SEO and first paint.
-- Built-in \`Head\` meta helpers, React Router with SSR, and block-based site building.
-- One-command scaffold: \`npx create-landrr-app\`. Packages on [npm/@landrr](https://www.npmjs.com/org/landrr).`,
+        description: `- Monorepo with a core library and a one-command app scaffold.
+- Built-in SEO helpers, routing, and a block-based page builder.
+- Run \`npx create-landrr-app\` to start; packages live on [npm/@landrr](https://www.npmjs.com/org/landrr).`,
         skills: [
           "React",
           "TypeScript",
@@ -221,12 +220,12 @@ export const contributions: Project[] = [
         id: "marblecms-contrib",
         title: "marblecms",
         summary:
-          "open-source headless cms for publishing. part of the vercel oss program.",
+          "open-source publishing cms. part of the vercel open-source program.",
         icon: "code",
-        description: `- Bug fixes across the [Marble](https://marblecms.com) monorepo.
-- Migrated the data layer from Prisma to Drizzle.
-- This site’s blog runs on Marble’s REST API and webhooks.
-- Part of the Vercel OSS Program.`,
+        description: `- Bug fixes across the [Marble](https://marblecms.com) project.
+- Helped move the database layer from Prisma to Drizzle.
+- This site's blog runs on Marble's API.
+- Supported through the Vercel open-source program.`,
         skills: ["TypeScript", "Drizzle", "PostgreSQL", "Next.js", "Hono"],
       },
     ],
@@ -250,8 +249,8 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Building [Trustmary](https://trustmary.com), a Finnish platform that collects, analyzes, and showcases customer feedback.
-- Helping turn authentic customer experience into AI visibility and social proof for 1800+ companies.`,
+        description: `- Building [Trustmary](https://trustmary.com), where Finnish companies collect and use customer feedback.
+- Works with 1800+ companies on turning reviews into material they can use in marketing and search.`,
         skills: ["TypeScript", "React", "Next.js", "Product"],
         isExpanded: true,
       },
@@ -279,8 +278,8 @@ export const experiences: Experience[] = [
         employmentType: "full-time",
         icon: "code",
         description: `- Designed and shipped [quickshops.app](https://quickshops.app), [drophost.space](https://drophost.space), [floras.app](https://floras.app), [haalarikone.fi](https://haalarikone.fi), and [landrr.js](https://github.com/valtterisa/landrr.js).
-- Various web development work for clients.
-- Contributing to [MarbleCMS](https://marblecms.com) (bug fixes, Prisma → Drizzle).`,
+- Client web projects on the side.
+- Contributes to [MarbleCMS](https://marblecms.com) (fixes and a database migration).`,
         skills: [
           "Next.js",
           "TypeScript",
@@ -319,8 +318,8 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Built and maintained Next.js, TypeScript, and React apps for international clients, including production deploys.
-- One of those clients was Teleport (US), which reached unicorn status.`,
+        description: `- Built and shipped web apps for international clients.
+- One of those clients was Teleport (US), before it hit unicorn status.`,
         skills: ["Next.js", "TypeScript", "React", "Node.js"],
         isExpanded: true,
       },

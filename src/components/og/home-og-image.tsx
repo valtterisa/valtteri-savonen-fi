@@ -8,7 +8,7 @@ export function HomeOgImage() {
         <OgLayout.Badge>product engineer</OgLayout.Badge>
         <OgLayout.Title>hey, i&apos;m valtteri!</OgLayout.Title>
         <OgLayout.Subtitle>
-          product engineer at trustmary, shipping products from finland.
+          product engineer at trustmary, building products from finland.
         </OgLayout.Subtitle>
       </OgLayout.Main>
       <OgLayout.Footer>
@@ -18,7 +18,7 @@ export function HomeOgImage() {
         />
         <OgLayout.Meta>
           <div style={{ color: "#f3f4f6", fontWeight: 600 }}>{SITE_NAME}</div>
-          <div>trustmary · next.js · typescript</div>
+          <div>trustmary · finland · valtterisavonen.fi</div>
         </OgLayout.Meta>
       </OgLayout.Footer>
     </OgLayout.Root>
