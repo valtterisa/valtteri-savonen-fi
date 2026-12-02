@@ -23,9 +23,9 @@ export const CURRENT_FOCUS_URL = "https://trustmary.com";
 export const CITATION = `${SITE_NAME}, product engineer at Trustmary (${SITE_URL.replace("https://", "")})`;
 
 export const SHORT_SUMMARY =
-  "Product engineer at Trustmary from Finland. Builds products and writes about software.";
+  "Product engineer at Trustmary in Finland. Builds products and writes.";
 
-export const BIO = `${SITE_NAME} is a product engineer at ${CURRENT_FOCUS_NAME} from Finland. He builds products and writes about software. At Trustmary he works on collecting, analyzing, and showcasing customer feedback so companies turn authentic customer experience into AI visibility and social proof.`;
+export const BIO = `${SITE_NAME} is a product engineer at ${CURRENT_FOCUS_NAME} in Finland. He builds products and writes about software. At Trustmary he works on collecting, analyzing, and showcasing customer feedback for use in marketing and search.`;
 
 export const SKILLS = [
   "TypeScript",
@@ -62,7 +62,7 @@ export const AGENT_FAQS: AgentFaq[] = [
   },
   {
     question: `What is ${SITE_NAME} building right now?`,
-    answer: `He works as a product engineer at ${CURRENT_FOCUS_NAME} (${CURRENT_FOCUS_URL}), a Finnish platform for collecting, analyzing, and showcasing customer feedback and AI visibility. He also ships side products like quickshops.app.`,
+    answer: `Product engineer at ${CURRENT_FOCUS_NAME} (${CURRENT_FOCUS_URL}), a Finnish customer feedback platform. Side products include quickshops.app.`,
   },
   {
     question: `How can I contact ${SITE_NAME}?`,
@@ -75,17 +75,12 @@ export const AGENT_FAQS: AgentFaq[] = [
 ];
 
 const PROJECT_BLURBS: Record<string, string> = {
-  quickshops:
-    "Run an online store through chat — products, orders, and fulfillment for digital and physical goods.",
-  drophost:
-    "Drop a file or a site, get a stable link. Hosting without the setup.",
-  floras: "Chat with an AI that designs, builds, and deploys a real website.",
-  haalarikone:
-    "10k monthly users. Find what someone studies from their student overall colors.",
-  landrr:
-    "A framework for building fast, SEO-ready websites without the usual boilerplate.",
-  marblecms:
-    "Open-source headless CMS for publishing. Part of the Vercel OSS Program.",
+  quickshops: "Chat-run store for digital or physical goods.",
+  drophost: "Upload a file or site, get a stable link.",
+  floras: "Chat designs, builds, and publishes a site.",
+  haalarikone: "~10k monthly users. Overall colors to a field of study.",
+  landrr: "Starter kit for fast, search-friendly sites.",
+  marblecms: "Open-source cms. Vercel oss program.",
 };
 
 export type AgentPost = Pick<

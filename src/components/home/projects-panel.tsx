@@ -13,7 +13,7 @@ export function ProjectsPanel() {
           id="contributions-heading"
           className="flex items-center gap-2 pb-4 font-mono text-xs tracking-wide text-muted-foreground uppercase"
         >
-          Contributing to OSS
+          open source
         </h2>
         <WorkExperience
           className="w-full [&_article]:first:pt-0 [&_article]:last:pb-0"

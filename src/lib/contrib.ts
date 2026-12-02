@@ -95,7 +95,7 @@ function buildCaption(days: ContributionDay[]): string {
   const startYear = days[0]?.date.slice(0, 4) ?? "";
   const endYear = days[days.length - 1]?.date.slice(0, 4) ?? "";
   const year =
-    endYear !== startYear ? `${startYear}–${endYear} ytd` : startYear;
+    endYear !== startYear ? `${startYear} to ${endYear} ytd` : startYear;
   return `${total} contributions in ${year}`;
 }
 
