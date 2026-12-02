@@ -2,7 +2,7 @@ export const SITE_URL = "https://valtterisavonen.fi";
 export const SITE_NAME = "Valtteri Savonen";
 export const SITE_HANDLE = "@valtterisavonen";
 export const DEFAULT_DESCRIPTION =
-  "Product engineer at Trustmary in Finland. Builds small products people use and writes about what he learns along the way.";
+  "Product engineer at Trustmary in Finland. Builds products and writes.";
 export const PERSON_ID = `${SITE_URL}/#person`;
 export const PROFILE_IMAGE_PATH = "/my-x-profile-pic.jpg";
 

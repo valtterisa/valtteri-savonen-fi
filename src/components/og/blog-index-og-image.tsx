@@ -8,7 +8,7 @@ export function BlogIndexOgImage() {
         <OgLayout.Badge>blog</OgLayout.Badge>
         <OgLayout.Title>writing about building software</OgLayout.Title>
         <OgLayout.Subtitle>
-          notes on products, engineering, and things i&apos;m learning.
+          notes on products and engineering.
         </OgLayout.Subtitle>
       </OgLayout.Main>
       <OgLayout.Footer>

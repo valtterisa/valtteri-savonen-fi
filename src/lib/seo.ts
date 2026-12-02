@@ -54,7 +54,7 @@ export function tabSeo(tab: Tab): SeoData {
     return {
       ...homeSeo(),
       description:
-        "Where Valtteri Savonen has worked: Trustmary, his own products, and client projects from Finland.",
+        "Valtteri Savonen: Trustmary, own products, and client work in Finland.",
       url: absoluteUrl("/?tab=experience"),
       canonical: absoluteUrl("/?tab=experience"),
     };
@@ -64,7 +64,7 @@ export function tabSeo(tab: Tab): SeoData {
     return {
       ...homeSeo(),
       description:
-        "Side projects by Valtteri Savonen: haalarikone.fi (student overall search), landrr.js, and open-source work on MarbleCMS.",
+        "Side projects: haalarikone.fi, landrr.js, and MarbleCMS.",
       url: absoluteUrl("/?tab=projects"),
       canonical: absoluteUrl("/?tab=projects"),
     };
@@ -78,8 +78,7 @@ export function blogTabSeo(): SeoData {
 
   return {
     ...homeSeo(),
-    description:
-      "Writing by Valtteri Savonen on products, engineering, and what he is learning.",
+    description: "Writing on products and engineering.",
     keywords:
       "Valtteri Savonen blog, software, products, building on the web",
     image: ogImageUrl("/og/blog.png"),

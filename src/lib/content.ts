@@ -44,13 +44,12 @@ export const products: Project[] = [
       {
         id: "quickshops-product",
         title: "quickshops.app",
-        summary:
-          "run an online store through chat: products, orders, and delivery for digital and physical goods.",
+        summary: "run a store through chat, digital or physical goods.",
         icon: "code",
-        description: `- Designed the storefront and how the pieces fit together.
-- Sellers manage products, inventory, orders, and payouts, including digital downloads and physical shipping.
-- Much of the shop runs through chat: update the catalog, change pages, adjust pricing, handle orders (from the dashboard, Telegram, or other connected tools).
-- Custom storefronts and outside tools can talk to the same backend.`,
+        description: `- Designed the storefront.
+- Products, inventory, orders, payouts, digital and physical delivery.
+- Chat updates catalog, pages, pricing, and orders.
+- Custom storefronts share the same backend.`,
         skills: [
           "Online store",
           "Chat",
@@ -71,11 +70,10 @@ export const products: Project[] = [
       {
         id: "drophost-product",
         title: "drophost.space",
-        summary:
-          "upload a file or a site, get a link that stays put. hosting without the usual setup.",
+        summary: "upload a file or site, get a link that stays.",
         icon: "code",
-        description: `- Upload a file or a zipped site and get a page on drophost.space (or your own domain).
-- Automated tools can publish the same way you do from the dashboard.`,
+        description: `- File or zip becomes a page on drophost.space or your domain.
+- Tools publish the same way as the dashboard.`,
         skills: ["File hosting", "Static sites", "Custom domains", "Sign-in"],
       },
     ],
@@ -93,12 +91,11 @@ export const products: Project[] = [
       {
         id: "floras-product",
         title: "floras.app",
-        summary:
-          "describe the site you want in chat; it designs, builds, and publishes it.",
+        summary: "chat designs, builds, and publishes a site.",
         icon: "code",
-        description: `- You talk through what you want; it turns the conversation into a real site you can edit, not a one-shot blob of HTML.
-- Each session gets its own preview environment so you can see the live site before you ship.
-- Publish to an address on floras.app and point DNS there when you are ready.`,
+        description: `- Chat turns into a site you can keep editing.
+- Preview in an isolated session before you ship.
+- Publish on floras.app with your own DNS.`,
         skills: ["AI", "Websites", "Live preview", "Publish"],
       },
     ],
@@ -127,11 +124,11 @@ export const projects: Project[] = [
         id: "haalarikone-product",
         title: "haalarikone.fi",
         summary:
-          "about 10k monthly users. find what someone studies from the colors on their finnish student overall.",
+          "~10k monthly users. overall colors to a field of study.",
         icon: "code",
-        description: `- About 10k people a month use it to match overall colors to a field of study.
-- Catalog of overall patterns, with the site in Finnish, English, and Swedish.
-- Search understands color words and school names; if nothing matches, a small language model tries once as a fallback.`,
+        description: `- Match Finnish student overall colors to a field.
+- Site in Finnish, English, and Swedish.
+- Search by color and school; small language model if nothing matches.`,
         skills: [
           "Search",
           "Student overalls",
@@ -160,12 +157,11 @@ export const projects: Project[] = [
       {
         id: "landrr-product",
         title: "landrr.js",
-        summary:
-          "a starter kit for fast websites that show up well in search, without the usual boilerplate.",
+        summary: "starter kit for fast, search-friendly sites.",
         icon: "code",
-        description: `- Core library plus a one-command app scaffold.
-- Built-in SEO helpers, routing, and a block-based page builder.
-- Run \`npx create-landrr-app\` to start; packages live on [npm/@landrr](https://www.npmjs.com/org/landrr).`,
+        description: `- Core library and \`npx create-landrr-app\` scaffold.
+- Built-in SEO, routing, and block pages.
+- Packages on [npm/@landrr](https://www.npmjs.com/org/landrr).`,
         skills: ["Websites", "SEO", "React", "npm packages"],
       },
     ],
@@ -189,13 +185,11 @@ export const contributions: Project[] = [
       {
         id: "marblecms-contrib",
         title: "marblecms",
-        summary:
-          "open-source publishing cms. part of the vercel open-source program.",
+        summary: "open-source cms. vercel oss program.",
         icon: "code",
-        description: `- Bug fixes across the [Marble](https://marblecms.com) project.
+        description: `- Bug fixes on [Marble](https://marblecms.com).
 - Moved the data layer to Drizzle.
-- This site's blog runs on Marble's API and webhooks.
-- Supported through the Vercel open-source program.`,
+- This blog runs on Marble's API and webhooks.`,
         skills: ["Open source", "CMS", "Publishing", "TypeScript"],
       },
     ],
@@ -247,9 +241,9 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Designed and shipped [quickshops.app](https://quickshops.app), [drophost.space](https://drophost.space), [floras.app](https://floras.app), [haalarikone.fi](https://haalarikone.fi), and [landrr.js](https://github.com/valtterisa/landrr.js).
-- Client web projects on the side.
-- Contributes to [MarbleCMS](https://marblecms.com) (fixes and a database migration).`,
+        description: `- Shipped [quickshops.app](https://quickshops.app), [drophost.space](https://drophost.space), [floras.app](https://floras.app), [haalarikone.fi](https://haalarikone.fi), and [landrr.js](https://github.com/valtterisa/landrr.js).
+- Client web work.
+- [MarbleCMS](https://marblecms.com) fixes and a database migration.`,
         skills: ["Web apps", "Products", "Client work", "Databases"],
         isExpanded: true,
       },
@@ -281,8 +275,8 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Built and maintained web apps for international clients, including production deploys.
-- One of those clients was Teleport (US), which reached unicorn status.`,
+        description: `- Web apps for international clients, including production deploys.
+- Client included Teleport (US), later a unicorn.`,
         skills: ["Web apps", "Client work", "International", "Production"],
         isExpanded: true,
       },
