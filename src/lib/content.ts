@@ -214,7 +214,8 @@ export const experiences: Experience[] = [
         employmentType: "full-time",
         icon: "code",
         description: `- Building [Trustmary](https://trustmary.com), a Finnish platform that collects, analyzes, and showcases customer feedback.
-- Trustmary works with 1800+ companies. He helps turn customer experience into material they can use in marketing and search.`,
+- Trustmary works with 1800+ companies.
+- Turning customer feedback into material for marketing and search.`,
         skills: ["Product", "Web app", "TypeScript", "React"],
         isExpanded: true,
       },
@@ -276,7 +277,7 @@ export const experiences: Experience[] = [
         employmentType: "full-time",
         icon: "code",
         description: `- Web apps for international clients, including production deploys.
-- Client included Teleport (US), later a unicorn.`,
+- One client was Teleport (US), which reached unicorn status.`,
         skills: ["Web apps", "Client work", "International", "Production"],
         isExpanded: true,
       },
