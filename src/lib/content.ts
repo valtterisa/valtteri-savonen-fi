@@ -193,7 +193,7 @@ export const contributions: Project[] = [
           "open-source publishing cms. part of the vercel open-source program.",
         icon: "code",
         description: `- Bug fixes across the [Marble](https://marblecms.com) project.
-- Migrated the data layer from Prisma to Drizzle.
+- Moved the data layer to Drizzle.
 - This site's blog runs on Marble's API and webhooks.
 - Supported through the Vercel open-source program.`,
         skills: ["Open source", "CMS", "Publishing", "TypeScript"],
