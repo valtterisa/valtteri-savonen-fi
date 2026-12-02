@@ -52,15 +52,11 @@ export const products: Project[] = [
 - Much of the shop runs through chat: update the catalog, change pages, adjust pricing, handle orders (from the dashboard, Telegram, or other connected tools).
 - Custom storefronts and outside tools can talk to the same backend.`,
         skills: [
-          "Next.js",
-          "TypeScript",
-          "Convex",
-          "Elysia.js",
-          "Stripe",
-          "MCP",
-          "SDK",
-          "Tailwind CSS",
-          "Vercel",
+          "Online store",
+          "Chat",
+          "Payments",
+          "Digital delivery",
+          "Physical shipping",
         ],
       },
     ],
@@ -80,15 +76,7 @@ export const products: Project[] = [
         icon: "code",
         description: `- Upload a file or a zipped site and get a page on drophost.space (or your own domain).
 - Automated tools can publish the same way you do from the dashboard.`,
-        skills: [
-          "Next.js",
-          "Cloudflare R2",
-          "PostgreSQL",
-          "Drizzle",
-          "Clerk",
-          "Autumn",
-          "MCP",
-        ],
+        skills: ["File hosting", "Static sites", "Custom domains", "Sign-in"],
       },
     ],
   },
@@ -111,16 +99,7 @@ export const products: Project[] = [
         description: `- You talk through what you want; it turns the conversation into a real site you can edit, not a one-shot blob of HTML.
 - Each session gets its own preview environment so you can see the live site before you ship.
 - Publish to an address on floras.app and point DNS there when you are ready.`,
-        skills: [
-          "Next.js",
-          "TypeScript",
-          "Convex",
-          "AI SDK",
-          "Blaxel",
-          "Astro",
-          "Cloudflare",
-          "Autumn",
-        ],
+        skills: ["AI", "Websites", "Live preview", "Publish"],
       },
     ],
   },
@@ -148,19 +127,17 @@ export const projects: Project[] = [
         id: "haalarikone-product",
         title: "haalarikone.fi",
         summary:
-          "about 10k monthly users. guess what someone studies from the colors on their finnish student overall.",
+          "about 10k monthly users. find what someone studies from the colors on their finnish student overall.",
         icon: "code",
         description: `- About 10k people a month use it to match overall colors to a field of study.
 - Catalog of overall patterns, with the site in Finnish, English, and Swedish.
 - Search understands color words and school names; if nothing matches, a small language model tries once as a fallback.`,
         skills: [
-          "Next.js",
-          "TypeScript",
-          "next-intl",
-          "Fuse.js",
-          "Vercel AI SDK",
-          "Tailwind CSS",
-          "Vercel",
+          "Search",
+          "Student overalls",
+          "Finnish",
+          "English",
+          "Swedish",
         ],
       },
     ],
@@ -186,17 +163,10 @@ export const projects: Project[] = [
         summary:
           "a starter kit for fast websites that show up well in search, without the usual boilerplate.",
         icon: "code",
-        description: `- Monorepo with a core library and a one-command app scaffold.
+        description: `- Core library plus a one-command app scaffold.
 - Built-in SEO helpers, routing, and a block-based page builder.
 - Run \`npx create-landrr-app\` to start; packages live on [npm/@landrr](https://www.npmjs.com/org/landrr).`,
-        skills: [
-          "React",
-          "TypeScript",
-          "Vite",
-          "SSR",
-          "Elysia.js",
-          "Turborepo",
-        ],
+        skills: ["Websites", "SEO", "React", "npm packages"],
       },
     ],
   },
@@ -223,10 +193,10 @@ export const contributions: Project[] = [
           "open-source publishing cms. part of the vercel open-source program.",
         icon: "code",
         description: `- Bug fixes across the [Marble](https://marblecms.com) project.
-- Helped move the database layer from Prisma to Drizzle.
-- This site's blog runs on Marble's API.
+- Migrated the data layer from Prisma to Drizzle.
+- This site's blog runs on Marble's API and webhooks.
 - Supported through the Vercel open-source program.`,
-        skills: ["TypeScript", "Drizzle", "PostgreSQL", "Next.js", "Hono"],
+        skills: ["Open source", "CMS", "Publishing", "TypeScript"],
       },
     ],
   },
@@ -249,9 +219,9 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Building [Trustmary](https://trustmary.com), where Finnish companies collect and use customer feedback.
-- Works with 1800+ companies on turning reviews into material they can use in marketing and search.`,
-        skills: ["TypeScript", "React", "Next.js", "Product"],
+        description: `- Building [Trustmary](https://trustmary.com), a Finnish platform that collects, analyzes, and showcases customer feedback.
+- Trustmary works with 1800+ companies. He helps turn customer experience into material they can use in marketing and search.`,
+        skills: ["Product", "Web app", "TypeScript", "React"],
         isExpanded: true,
       },
     ],
@@ -280,14 +250,7 @@ export const experiences: Experience[] = [
         description: `- Designed and shipped [quickshops.app](https://quickshops.app), [drophost.space](https://drophost.space), [floras.app](https://floras.app), [haalarikone.fi](https://haalarikone.fi), and [landrr.js](https://github.com/valtterisa/landrr.js).
 - Client web projects on the side.
 - Contributes to [MarbleCMS](https://marblecms.com) (fixes and a database migration).`,
-        skills: [
-          "Next.js",
-          "TypeScript",
-          "React",
-          "Node.js",
-          "PostgreSQL",
-          "Convex",
-        ],
+        skills: ["Web apps", "Products", "Client work", "Databases"],
         isExpanded: true,
       },
       {
@@ -318,9 +281,9 @@ export const experiences: Experience[] = [
         },
         employmentType: "full-time",
         icon: "code",
-        description: `- Built and shipped web apps for international clients.
-- One of those clients was Teleport (US), before it hit unicorn status.`,
-        skills: ["Next.js", "TypeScript", "React", "Node.js"],
+        description: `- Built and maintained web apps for international clients, including production deploys.
+- One of those clients was Teleport (US), which reached unicorn status.`,
+        skills: ["Web apps", "Client work", "International", "Production"],
         isExpanded: true,
       },
     ],

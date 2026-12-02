@@ -25,7 +25,7 @@ export const CITATION = `${SITE_NAME}, product engineer at Trustmary (${SITE_URL
 export const SHORT_SUMMARY =
   "Product engineer at Trustmary in Finland. He builds small products people use and writes about what he learns along the way.";
 
-export const BIO = `${SITE_NAME} is a product engineer at ${CURRENT_FOCUS_NAME} in Finland. He builds products and writes about software. At Trustmary he helps companies collect customer feedback and put it to work in marketing and search.`;
+export const BIO = `${SITE_NAME} is a product engineer at ${CURRENT_FOCUS_NAME} in Finland. He builds products and writes about software. At Trustmary he works on collecting, analyzing, and showcasing customer feedback so companies can use it in marketing and search.`;
 
 export const SKILLS = [
   "TypeScript",
@@ -62,7 +62,7 @@ export const AGENT_FAQS: AgentFaq[] = [
   },
   {
     question: `What is ${SITE_NAME} building right now?`,
-    answer: `He works as a product engineer at ${CURRENT_FOCUS_NAME} (${CURRENT_FOCUS_URL}), a Finnish platform for customer feedback and reviews. He also ships side products like quickshops.app.`,
+    answer: `He works as a product engineer at ${CURRENT_FOCUS_NAME} (${CURRENT_FOCUS_URL}), a Finnish platform that collects, analyzes, and showcases customer feedback. He also ships side products like quickshops.app.`,
   },
   {
     question: `How can I contact ${SITE_NAME}?`,
@@ -81,7 +81,7 @@ const PROJECT_BLURBS: Record<string, string> = {
     "Upload a file or a site, get a link that stays put. Hosting without the usual setup.",
   floras: "Describe the site you want in chat; it designs, builds, and publishes it.",
   haalarikone:
-    "About 10k monthly users. Guess what someone studies from the colors on their Finnish student overall.",
+    "About 10k monthly users. Find what someone studies from the colors on their Finnish student overall.",
   landrr:
     "A starter kit for fast websites that show up well in search, without the usual boilerplate.",
   marblecms:
@@ -93,7 +93,9 @@ export type AgentPost = Pick<
   "slug" | "title" | "description" | "publishedAt" | "updatedAt"
 > & {
   content?: string;
-};export type ProjectCard = {
+};
+
+export type ProjectCard = {
   id: string;
   name: string;
   url?: string;
