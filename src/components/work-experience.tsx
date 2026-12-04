@@ -1,9 +1,6 @@
 "use client";
 
-import {
-  ChevronDownIcon,
-  ExternalLinkIcon,
-} from "lucide-react";
+import { ArrowSquareOutIcon, CaretDownIcon } from "@phosphor-icons/react";
 import {
   type ComponentProps,
   type ReactElement,
@@ -110,12 +107,12 @@ function ExperienceItem({
               {experience.companyName}
             </h3>
             {experience.isCurrentEmployer ? <CurrentDot /> : null}
-            <ChevronDownIcon
+            <CaretDownIcon
+              weight="regular"
               className={cn(
                 "ml-auto size-4 shrink-0 text-muted-foreground motion-safe:transition-transform motion-safe:duration-200 motion-safe:ease-out",
                 open && "rotate-180",
               )}
-              strokeWidth={1.75}
               aria-hidden
             />
           </button>
@@ -249,7 +246,11 @@ function ExperienceLinks({ links }: { links?: ExperienceLink[] }) {
           >
             {link.icon}
             <span>{link.label}</span>
-            <ExternalLinkIcon className="size-3.5 shrink-0" strokeWidth={1.75} />
+            <ArrowSquareOutIcon
+              weight="regular"
+              className="size-3.5 shrink-0"
+              aria-hidden
+            />
           </a>
         </li>
       ))}

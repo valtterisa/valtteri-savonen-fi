@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { Moon, Sun } from "lucide-react";
+import { MoonIcon, SunIcon } from "@phosphor-icons/react";
 import { Button } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import {
@@ -106,8 +106,16 @@ export function ThemeSwitcher({ className }: { className?: string }) {
             className={cn("relative shrink-0", className)}
             aria-label={label}
           >
-            <Sun className="size-4 scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
-            <Moon className="absolute size-4 scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
+            <SunIcon
+              weight="regular"
+              className="size-4 scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90"
+              aria-hidden
+            />
+            <MoonIcon
+              weight="regular"
+              className="absolute size-4 scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0"
+              aria-hidden
+            />
             <span className="sr-only">{label}</span>
           </Button>
         </TooltipTrigger>
