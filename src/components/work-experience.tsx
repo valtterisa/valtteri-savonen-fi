@@ -77,7 +77,13 @@ function ExperienceItem({
     .join("\n");
   const hasDescription = description.length > 0;
   const [open, setOpen] = useState(hasDescription && defaultOpen);
-  const icon = experience.positions.find((position) => position.icon)?.icon;
+  const positionsWithIcons = experience.positions.filter(
+    (position) => position.icon,
+  );
+  const icon =
+    open && positionsWithIcons.length > 1
+      ? positionsWithIcons[positionsWithIcons.length - 1].icon
+      : positionsWithIcons[0]?.icon;
   const summary =
     experience.positions.find((position) => position.summary)?.summary ??
     fallbackSummary(experience);
