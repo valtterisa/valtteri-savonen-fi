@@ -1,11 +1,11 @@
-import { CodeXmlIcon, LightbulbIcon } from "lucide-react";
+import { CodeIcon, LightbulbIcon } from "@phosphor-icons/react";
 import type { ReactElement } from "react";
 import type { ExperienceItem, PositionIconName } from "../../lib/content";
 import type { ExperienceItemType } from "../work-experience";
 
 const POSITION_ICONS: Record<PositionIconName, ReactElement> = {
-  code: <CodeXmlIcon strokeWidth={1.75} />,
-  lightbulb: <LightbulbIcon strokeWidth={1.75} />,
+  code: <CodeIcon weight="regular" aria-hidden />,
+  lightbulb: <LightbulbIcon weight="regular" aria-hidden />,
 };
 
 export function toWorkExperience(
