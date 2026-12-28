@@ -60,7 +60,11 @@ export function HomePage({
           <Profile.Root>
             <Profile.Avatar src={PROFILE_IMAGE_PATH} alt="Valtteri Savonen" />
             <Profile.Content>
-              <Profile.Title>hey, i'm valtteri!</Profile.Title>
+              <Profile.Title
+                action={<ThemeSwitcher className="-my-0.5 -mr-2" />}
+              >
+                hey, i'm valtteri!
+              </Profile.Title>
               <Profile.Subtitle>
                 product engineer{" "}
                 <InlineExternalLink href="https://trustmary.com">
@@ -68,7 +72,6 @@ export function HomePage({
                 </InlineExternalLink>
               </Profile.Subtitle>
             </Profile.Content>
-            <ThemeSwitcher className="ml-auto" />
           </Profile.Root>
 
           <SocialLinks.Root>
