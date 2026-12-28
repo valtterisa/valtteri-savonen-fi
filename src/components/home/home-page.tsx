@@ -68,11 +68,11 @@ export function HomePage({
                 </InlineExternalLink>
               </Profile.Subtitle>
             </Profile.Content>
-            <ThemeSwitcher className="ml-auto" />
           </Profile.Root>
 
           <SocialLinks.Root>
             <SocialLinks.Links />
+            <ThemeSwitcher className="-my-1.5 -mr-2 ml-auto" />
           </SocialLinks.Root>
 
           <ContributionGraph.Root graph={graph} />
