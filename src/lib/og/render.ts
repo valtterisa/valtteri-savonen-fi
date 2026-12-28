@@ -22,7 +22,7 @@ export async function renderOgImage(element: ReactElement): Promise<ArrayBuffer>
   });
 
   const png = resvg.render().asPng();
-  return png.buffer.slice(png.byteOffset, png.byteOffset + png.byteLength);
+  return new Uint8Array(png).buffer;
 }
 
 export function ogImageHeaders(maxAge = 86400): HeadersInit {
