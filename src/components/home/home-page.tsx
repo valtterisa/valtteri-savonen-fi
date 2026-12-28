@@ -55,7 +55,8 @@ export function HomePage({
 
   return (
     <SiteShell.Root>
-      <SiteShell.Container>
+      <SiteShell.Container className="relative">
+        <ThemeSwitcher className="absolute top-2 right-4 md:top-22 md:right-6" />
         <SiteShell.Header>
           <Profile.Root>
             <Profile.Avatar src={PROFILE_IMAGE_PATH} alt="Valtteri Savonen" />
@@ -72,7 +73,6 @@ export function HomePage({
 
           <SocialLinks.Root>
             <SocialLinks.Links />
-            <ThemeSwitcher className="-my-1.5 -mr-2 ml-auto" />
           </SocialLinks.Root>
 
           <ContributionGraph.Root graph={graph} />
