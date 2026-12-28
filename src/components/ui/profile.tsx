@@ -8,7 +8,7 @@ type ProfileRootProps = {
 
 function Root({ children }: ProfileRootProps) {
   return (
-    <div className="flex items-center gap-6 mb-6 w-full">{children}</div>
+    <div className="flex items-center gap-6 max-[359px]:gap-4 mb-6 w-full">{children}</div>
   );
 }
 
@@ -55,10 +55,16 @@ function Content({ children }: ProfileContentProps) {
 
 type ProfileTitleProps = {
   children: ReactNode;
+  action?: ReactNode;
 };
 
-function Title({ children }: ProfileTitleProps) {
-  return <h1 className="text-xl md:text-2xl font-bold mb-3">{children}</h1>;
+function Title({ children, action }: ProfileTitleProps) {
+  return (
+    <div className="flex items-center justify-between mb-3">
+      <h1 className="text-xl max-[359px]:text-lg md:text-2xl font-bold">{children}</h1>
+      {action}
+    </div>
+  );
 }
 
 type ProfileSubtitleProps = {

@@ -55,13 +55,16 @@ export function HomePage({
 
   return (
     <SiteShell.Root>
-      <SiteShell.Container className="relative">
-        <ThemeSwitcher className="absolute top-2 right-4 md:top-22 md:right-6" />
+      <SiteShell.Container>
         <SiteShell.Header>
           <Profile.Root>
             <Profile.Avatar src={PROFILE_IMAGE_PATH} alt="Valtteri Savonen" />
             <Profile.Content>
-              <Profile.Title>hey, i'm valtteri!</Profile.Title>
+              <Profile.Title
+                action={<ThemeSwitcher className="-my-0.5 -mr-2" />}
+              >
+                hey, i'm valtteri!
+              </Profile.Title>
               <Profile.Subtitle>
                 product engineer{" "}
                 <InlineExternalLink href="https://trustmary.com">
