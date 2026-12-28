@@ -21,6 +21,7 @@ function Root({ children }: OgRootProps) {
       style={{
         width: "100%",
         height: "100%",
+        boxSizing: "border-box",
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",

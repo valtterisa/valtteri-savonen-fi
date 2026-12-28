@@ -7,7 +7,7 @@ const OG_WIDTH = 1200;
 const OG_HEIGHT = 630;
 
 export async function renderOgImage(element: ReactElement): Promise<ArrayBuffer> {
-  const fonts = await getOgFonts();
+  const fonts = getOgFonts();
   const svg = await satori(element, {
     width: OG_WIDTH,
     height: OG_HEIGHT,
